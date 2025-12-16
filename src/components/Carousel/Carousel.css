@@ -1,0 +1,85 @@
+.carousel {
+  padding: 4rem 1.5rem;
+  background: #fff7ed;
+  text-align: center;
+}
+
+.carousel h2 {
+  font-size: 2.5rem;
+  color: #7c2d12;
+  margin-bottom: 2rem;
+}
+
+.carousel-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.carousel-box button {
+  background: #ea580c;
+  color: white;
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.carousel-card {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  max-width: 300px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-card img {
+  width: 100%;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.carousel-card h3 {
+  font-size: 1.3rem;
+  color: #92400e;
+}
+
+.carousel-card p {
+  font-size: 0.95rem;
+  color: #78350f;
+}
+
+.carousel-card span {
+  display: block;
+  margin-top: 0.75rem;
+  font-weight: 700;
+  color: #ea580c;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  background: #fed7aa;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dots span.active {
+  background: #ea580c;
+}
+
+@media (max-width: 600px) {
+  .carousel-box button {
+    display: none;
+  }
+}
